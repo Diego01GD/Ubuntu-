@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: conexion-tecnm
+  namespace: default
+type: Opaque
+stringData:
+  DB_HOST: mysql-tecnm
+  MYSQL_DATABASE: tecnm
+  MYSQL_USER: usuario_web
+  MYSQL_PASSWORD: ClaveWeb123
+  MYSQL_ROOT_PASSWORD: RootTecnm123
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql-tecnm
+  namespace: default
+spec:
+  type: ClusterIP
+  selector:
+    app: mysql-tecnm
+  ports:
+    - port: 3306
+      targetPort: 3306

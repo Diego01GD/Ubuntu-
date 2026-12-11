@@ -1,0 +1,8 @@
+CREATE TABLE usuarios (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(120) NOT NULL,
+  carrera VARCHAR(120) NOT NULL,
+  semestre INT NOT NULL
+);
+INSERT INTO usuarios (nombre, correo)
+VALUES ('Diego A. Tzec Ku', kualexander69@gmail.com);
